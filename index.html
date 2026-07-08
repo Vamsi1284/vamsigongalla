@@ -2,87 +2,117 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gongalla Vamsi Krishna – Academic Profile</title>
-    <style>
-        body { font-family: Arial, sans-serif; margin:0; padding:0; line-height:1.6; background-color:#f7f7f7;}
-        header { background-color:#0b3d91; color:white; padding:20px 0; text-align:center;}
-        header h1 { margin:0; font-size:2em;}
-        header p { margin:5px 0 0; font-size:1.1em;}
-        section { padding:20px 40px; max-width:900px; margin:auto; background-color:white; margin-top:20px; border-radius:8px;}
-        h2 { color:#0b3d91; border-bottom:2px solid #0b3d91; padding-bottom:5px;}
-        ul { list-style: disc; margin-left: 20px;}
-        .contact a { color:#0b3d91; text-decoration:none;}
-        .contact a:hover { text-decoration:underline;}
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gongalla Vamsi Krishna – Academic Profile</title>
+<style>
+body {font-family: Arial, sans-serif; margin:0; padding:0; background:#f4f4f4; color:#333;}
+header {background:#003366; color:white; text-align:center; padding:20px 0;}
+header img {width:180px; height:auto; margin-bottom:10px; border:0;}
+header h1 {margin:0; font-size:2em;}
+header p {margin:5px 0;}
+.tabs {display:flex; justify-content:center; background:#0b3d91;}
+.tabs button {background:#0b3d91; color:white; border:none; padding:15px 20px; cursor:pointer; font-size:1em;}
+.tabs button:hover {background:#002050;}
+.tabcontent {display:none; padding:20px; max-width:900px; margin:auto; background:white; border-radius:8px; margin-top:20px;}
+h2 {color:#0b3d91; border-bottom:2px solid #0b3d91; padding-bottom:5px;}
+ul {margin-left:20px;}
+.contact a {color:#0b3d91; text-decoration:none;}
+.contact a:hover {text-decoration:underline;}
+.card {background:#f7f7f7; padding:15px; margin:10px 0; border-radius:8px; box-shadow:0 2px 6px rgba(0,0,0,0.1);}
+</style>
 </head>
 <body>
+
 <header>
-    <h1>Gongalla Vamsi Krishna</h1>
-    <p>Postdoctoral Researcher – Transportation Engineering</p>
-    <p>Email: <a href="mailto:vamsigongalla284@gmail.com">vamsigongalla284@gmail.com</a> | Phone: +91 6303936628</p>
+<img src="Vamsi_Photo.jpeg" alt="Gongalla Vamsi Krishna">
+<h1>Gongalla Vamsi Krishna</h1>
+<p>Postdoctoral Researcher – Transportation Engineering</p>
+<p>Email: <a href="mailto:vamsigongalla284@gmail.com">vamsigongalla284@gmail.com</a> | Phone: +91 6303936628</p>
 </header>
 
-<section>
-    <h2>About Me</h2>
-    <p>PhD thesis submitted in Transportation Engineering at IIT Delhi (February 2026), expected degree completion July 2026. Currently working as a Postdoctoral Research Associate at IISc Bangalore. My research focuses on travel behaviour, workplace social networks, ride-hailing, and adoption of alternative fuel vehicles (AFVs).</p>
-</section>
+<div class="tabs">
+<button onclick="openTab('about')">About Me</button>
+<button onclick="openTab('education')">Education</button>
+<button onclick="openTab('research')">Research</button>
+<button onclick="openTab('projects')">Projects</button>
+<button onclick="openTab('publications')">Publications</button>
+<button onclick="openTab('awards')">Awards</button>
+<button onclick="openTab('skills')">Skills</button>
+<button onclick="openTab('contact')">Contact</button>
+</div>
 
-<section>
-    <h2>Education</h2>
-    <ul>
-        <li>Ph.D. in Transportation Engineering – IIT Delhi, 2020–2026</li>
-        <li>M.Tech in Transportation Systems Engineering – NIT Rourkela, 2018–2020</li>
-        <li>B.Tech in Civil Engineering – IIIT RK Valley, 2013–2017</li>
-    </ul>
-</section>
+<div id="about" class="tabcontent">
+<h2>About Me</h2>
+<p>PhD thesis submitted in Transportation Engineering at IIT Delhi (Feb 2026), degree expected July 2026. Currently Postdoctoral Research Associate at IISc Bangalore. Research focuses on travel behaviour, workplace social networks, ride-hailing, and alternative fuel vehicles (AFVs).</p>
+</div>
 
-<section>
-    <h2>Research Interests</h2>
-    <ul>
-        <li>Travel behavior and commuting networks</li>
-        <li>Social and spatial conformity in mobility decisions</li>
-        <li>Ride-hailing and EV adoption</li>
-        <li>Urban mobility modeling & GIS</li>
-        <li>Econometric modeling, Discrete Choice Modeling, NLP, Machine Learning</li>
-    </ul>
-</section>
+<div id="education" class="tabcontent">
+<h2>Education</h2>
+<ul>
+<li>Ph.D. Transportation Engineering – IIT Delhi (2020–2026, Submitted)</li>
+<li>M.Tech Transportation Systems Engineering – NIT Rourkela (2018–2020)</li>
+<li>B.Tech Civil Engineering – IIIT RK Valley (2013–2017)</li>
+</ul>
+</div>
 
-<section>
-    <h2>Research Projects</h2>
-    <ul>
-        <li>Machine learning-assisted highway demand assessment and incident prediction using NHAI data</li>
-        <li>Evacuation modeling in Himalayan regions: citizen mobility patterns and disaster vulnerability</li>
-        <li>Bus pass ownership and travel study in Hubli-Dharwad twin city</li>
-        <li>Decision support framework for electric freight planning considering topography and disaster vulnerability</li>
-    </ul>
-</section>
+<div id="research" class="tabcontent">
+<h2>Research Interests</h2>
+<ul>
+<li>Travel behavior and commuting networks</li>
+<li>Social and spatial conformity in mobility decisions</li>
+<li>Ride-hailing and EV adoption</li>
+<li>Urban mobility modeling & GIS</li>
+<li>Econometric Modeling, Discrete Choice Modeling, NLP, Machine Learning</li>
+</ul>
+</div>
 
-<section>
-    <h2>Publications / Under Review</h2>
-    <ul>
-        <li>Effects of workplace peers and informational and normative conformities on commute mode decisions. RTBM, Elsevier (2025)</li>
-        <li>Thresholds for social conformity effects in alternative fuel vehicle adoption. Transportation Research Part A (2025)</li>
-        <li>Unveiling electric vehicle research trends using text mining with BERT. Transportation in Developing Economies (2025)</li>
-        <li>Spatial and social spillovers in AFV adoption decisions. Transport Research Part D (under review)</li>
-        <li>Ride-hailing choices in workplace environments: Informational and normative conformity effects. Transportation, Springer (under review)</li>
-    </ul>
-</section>
+<div id="projects" class="tabcontent">
+<h2>Research Projects</h2>
+<div class="card">Machine learning-assisted highway demand assessment and incident prediction using NHAI data</div>
+<div class="card">Evacuation modeling in Himalayan regions: citizen mobility patterns and disaster vulnerability</div>
+<div class="card">Bus pass ownership and travel study in Hubli-Dharwad twin city</div>
+<div class="card">Decision support framework for electric freight planning considering topography and disaster vulnerability</div>
+</div>
 
-<section>
-    <h2>Technical Skills</h2>
-    <ul>
-        <li>Python, R, VISUM, QGIS, SPSS, Biogeme</li>
-        <li>Econometric Modeling, Discrete Choice Modelling, Travel Demand Analysis</li>
-        <li>Text Mining, Natural Language Processing, Machine Learning</li>
-    </ul>
-</section>
+<div id="publications" class="tabcontent">
+<h2>Publications</h2>
+<div class="card">Krishna, G.V., and Manoj, M., (2025), “Impact of Academic Workplace Social Connections on Preferences for Alternative Fuel Vehicle: A Case IIT Delhi Campus”. CESAFIESTA, IIT Ropar. (Best Poster Award)</div>
+<div class="card">Krishna, G.V., and Manoj, M., (2025), “Occupational heterogeneity in ride-hailing mode preferences: the context of Hyderabad city”. Urban Mobility India Conference, Gurugram. (Best Paper Award)</div>
+<div class="card">Effects of workplace peers and informational and normative conformities on commute mode decisions. RTBM, Elsevier (2025)</div>
+<div class="card">Thresholds for social conformity effects in alternative fuel vehicle adoption. Transportation Research Part A (2025)</div>
+</div>
 
-<section>
-    <h2>Contact</h2>
-    <p class="contact">Email: <a href="mailto:vamsigongalla284@gmail.com">vamsigongalla284@gmail.com</a></p>
-</section>
+<div id="awards" class="tabcontent">
+<h2>Awards & Honors</h2>
+<div class="card">Best Poster Award – CESAFIESTA, IIT Ropar, 2025</div>
+<div class="card">Best Paper Award – Urban Mobility India Conference, Gurugram, 2025</div>
+</div>
+
+<div id="skills" class="tabcontent">
+<h2>Technical Skills</h2>
+<ul>
+<li>Python, R, VISUM, QGIS, SPSS, Biogeme</li>
+<li>Econometric Modeling, Discrete Choice Modeling, Travel Demand Analysis</li>
+<li>Text Mining, NLP, Machine Learning</li>
+</ul>
+</div>
+
+<div id="contact" class="tabcontent">
+<h2>Contact</h2>
+<p class="contact">Email: <a href="mailto:vamsigongalla284@gmail.com">vamsigongalla284@gmail.com</a></p>
+</div>
+
+<script>
+function openTab(tabName) {
+  var i, tabcontent;
+  tabcontent = document.getElementsByClassName("tabcontent");
+  for (i = 0; i < tabcontent.length; i++) { tabcontent[i].style.display = "none"; }
+  document.getElementById(tabName).style.display = "block";
+}
+// Open the first tab by default
+document.getElementsByClassName("tabcontent")[0].style.display = "block";
+</script>
 
 </body>
 </html>
